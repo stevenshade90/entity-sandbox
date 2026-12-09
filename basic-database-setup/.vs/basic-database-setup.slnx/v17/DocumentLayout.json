@@ -5,6 +5,13 @@
     {
       "AbsoluteMoniker": "D:0:0:{DB8CCACE-98F8-DF67-DB6D-88946B681A6E}|basic-database-setup\\basic-database-setup.csproj|c:\\users\\steve\\source\\repos\\entity-framework-core-sandbox\\basic-database-setup\\basic-database-setup\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DB8CCACE-98F8-DF67-DB6D-88946B681A6E}|basic-database-setup\\basic-database-setup.csproj|solutionrelative:basic-database-setup\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB8CCACE-98F8-DF67-DB6D-88946B681A6E}|basic-database-setup\\basic-database-setup.csproj|c:\\users\\steve\\source\\repos\\entity-framework-core-sandbox\\basic-database-setup\\basic-database-setup\\basic-database-setup.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DB8CCACE-98F8-DF67-DB6D-88946B681A6E}|basic-database-setup\\basic-database-setup.csproj|solutionrelative:basic-database-setup\\basic-database-setup.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +21,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -27,6 +34,32 @@
             {
               "$type": "Bookmark",
               "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Microsoft.NET.TargetFrameworkInference.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "ViewState": "AgIAAJAAAAAAAAAAAADwv6UAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-12-09T23:05:24.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "basic-database-setup",
+              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\entity-framework-core-sandbox\\basic-database-setup\\basic-database-setup\\basic-database-setup.csproj",
+              "RelativeDocumentMoniker": "basic-database-setup\\basic-database-setup.csproj",
+              "ToolTip": "C:\\Users\\steve\\source\\repos\\entity-framework-core-sandbox\\basic-database-setup\\basic-database-setup\\basic-database-setup.csproj",
+              "RelativeToolTip": "basic-database-setup\\basic-database-setup.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-09T23:03:40.242Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
