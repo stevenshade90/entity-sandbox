@@ -2,14 +2,18 @@
 {
     public class ApplicationDbContext : DbContext
     {
-        public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : base(options)
-        {
-
-        }
+        public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : base(options) { }
+        public DbSet<Car> Cars { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
-        {
-                
+        {       
         }
+    }
+
+    public class Car
+    {
+        public string Color { get; set; }
+        public string PetName { get; set; }
+        public string MakeId { get; set; }
     }
 }
