@@ -4,7 +4,14 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+
+        }
+        static void SampleSaveCHanges()
+        {
+            using ApplicationDbContext context = new ApplicationDbContext(new DbContextOptions<ApplicationDbContext>());
+            //var entity = new { Name = "Sample" };
+            //context.Add(entity);
+            context.SaveChanges();
         }
     }
 }

@@ -6,3 +6,5 @@ global using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
 global using System.ComponentModel.DataAnnotations;
 global using System.ComponentModel.DataAnnotations.Schema;
+
+global using basic_database_setup;
