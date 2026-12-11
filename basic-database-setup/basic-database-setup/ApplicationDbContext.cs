@@ -10,7 +10,7 @@
         }
     }
 
-    public class Car
+    public record Car
     {
         public string Color { get; set; }
         public string PetName { get; set; }
